@@ -5,21 +5,22 @@ Learn how to enable conditional compilation in a shared [Xamarin Forms](https://
 
 Create a new Blank App project (Xamarin.Forms.Shared) and add a new **Forms Xaml Page** named MyPage.xaml to the shared project.
 
-![](http://firstfloorsoftware.com/media/github/xcc/mypage.png)
+![](http://firstfloorsoftware.com/media/github/xcc/mysharedpage.png)
 
 ### Step 2) Set MyPage as main page.
-Open App.cs in the Shared project and replace the GetMainPage method with the following:
+Open App.cs in the Shared project and replace the App() constructor with the following:
 ```c#
-public static Page GetMainPage()
+public App ()
 {
-  return new MyPage();
+  // The root page of your application
+  MainPage = new MyPage();
 }
 ```
 
 ### Step 3) Enable XCC
 Open the solution context menu and select **Manage NuGet Package for Solution...**. Search for **xcc** and install the [XAML Conditional Compilation NuGet package](http://www.nuget.org/packages/xcc) in all projects.
 
-![](http://firstfloorsoftware.com/media/github/xcc/enablexcc.png)
+![](http://firstfloorsoftware.com/media/github/xcc/xccprojects.png)
 
 ### Step 4) Create XML attributes
 
@@ -42,7 +43,7 @@ The **mc:Ignorable** attribute ensure the new xmlns prefixes are ignored by desi
 ### Step 5) Start using conditional compilation
 With the conditional compilation namespaces in place we can now replace the ContentPage content with the following XAML
 ```xml
-<StackLayout  VerticalOptions="FillAndExpand">
+<StackLayout VerticalOptions="FillAndExpand">
   <Label Text="Always visible" VerticalOptions="Center" HorizontalOptions="Center"
     android:TextColor="Green"
     ios:TextColor="Yellow"
