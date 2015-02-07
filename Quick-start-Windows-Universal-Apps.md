@@ -1,15 +1,14 @@
-# Quick start Windows Universal Apps
 Learn how to enable conditional compilation in shared XAML files of a Universal App project (available in Visual Studio 2013 Update 2).
 
-## Step 1) Create project and share MainPage.xaml
+### Step 1) Create project and share MainPage.xaml
 Create a new Blank Universal App project. Copy the MainPage.xaml from the Windows 8.1 project to the Shared project. Remove the MainPage from both Windows and Windows Phone project. The MainPage.xaml is now shared in both projects.
 
 ![](http://firstfloorsoftware.com/media/github/xcc/UniversalShared.png)
 
-## Step 2) Enable XCC
+### Step 2) Enable XCC
 Open the solution context menu and select **Manage NuGet Package for Solution...**. Search for **xcc** and install the[ XAML Conditional Compilation NuGet package](http://www.nuget.org/packages/xcc) in both projects.
 
-## Step 3) Create XML attributes
+### Step 3) Create XML attributes
 Open MainPage.xaml in the Shared project and add (or update) the following attributes to the root element
 ```xml
 <Page ...
@@ -24,7 +23,7 @@ The **xmlns:win81** and **xmlns:wp81** attributes define the namespaces for cond
 
 The **mc:Ignorable** attribute ensure the new xmlns prefixes are ignored by designers and compilers. The **mc:ProcessContent** attribute enables Intellisense inside conditional regions.
 
-## Step 4) Start using conditional compilation
+### Step 4) Start using conditional compilation
 With the conditional compilation namespaces in place we can now enter the following XAML
 ```xml
 <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
@@ -38,7 +37,7 @@ With the conditional compilation namespaces in place we can now enter the follow
 </StackPanel>
 ```
 
-## Step 5) Run
+### Step 5) Run
 Compile and run the Windows 8.1 project. The following page is shown:
 
 ![](http://firstfloorsoftware.com/media/github/xcc/MainPage.Win81.png)
