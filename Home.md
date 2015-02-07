@@ -1,5 +1,3 @@
-## Concept
-
 XCC introduces custom XML namespaces for defining conditions. When an XML element or attribute is in a custom condition namespace, it is included or excluded based on the compilation symbols. XCC includes a MSBuild task that preprocesses the XAML just before handing it over to the XAML compiler.
 
 The following XML namespace declarations define debug and release conditions:
