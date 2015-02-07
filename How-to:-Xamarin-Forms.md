@@ -46,7 +46,7 @@ With the conditional compilation namespaces in place we can now replace the Cont
 <StackLayout VerticalOptions="FillAndExpand">
   <Label Text="Always visible" VerticalOptions="Center" HorizontalOptions="Center"
     android:TextColor="Green"
-    ios:TextColor="Yellow"
+    ios:TextColor="Blue"
     wp:TextColor="Red" />
   <android:Label Text="Android only" VerticalOptions="Center" HorizontalOptions="Center"/>
   <ios:Label Text="iOS only" VerticalOptions="Center" HorizontalOptions="Center"/>
@@ -58,7 +58,7 @@ With the conditional compilation namespaces in place we can now replace the Cont
 ### Step 6) Run
 Compile and run the **Android** project. The following content is shown:
 
-![](http://firstfloorsoftware.com/media/github/xcc/result.android.png)
+![](http://firstfloorsoftware.com/media/github/xcc/result.droid.png)
 
 Compile and run the **iOS** project. The following content is shown:
 
@@ -66,4 +66,4 @@ Compile and run the **iOS** project. The following content is shown:
 
 Run the **Windows Phone** project and the following content is shown:
 
-![](http://firstfloorsoftware.com/media/github/xcc/result.wp.png)
+![](http://firstfloorsoftware.com/media/github/xcc/result.wp8.png)
