@@ -1,4 +1,4 @@
-Learn how to enable conditional compilation in shared XAML files of a Universal App project (available in Visual Studio 2013 Update 2).
+Learn how to enable conditional compilation in shared XAML files of a Universal App project (available in Visual Studio 2013 Update 2) in five easy steps.
 
 ### Step 1) Create project and share MainPage.xaml
 Create a new Blank Universal App project. Copy the MainPage.xaml from the Windows 8.1 project to the Shared project. Remove the MainPage from both Windows and Windows Phone project. The MainPage.xaml is now shared in both projects.
