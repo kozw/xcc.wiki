@@ -58,12 +58,12 @@ With the conditional compilation namespaces in place we can now replace the Cont
 ### Step 6) Run
 Compile and run the **Android** project. The following content is shown:
 
-![](http://firstfloorsoftware.com/media/github/xcc/result.droid.png)
+![](http://firstfloorsoftware.com/media/github/xcc/xamarin.result.droid.png)
 
 Compile and run the **iOS** project. The following content is shown:
 
-![](http://firstfloorsoftware.com/media/github/xcc/result.ios.png)
+![](http://firstfloorsoftware.com/media/github/xcc/xamarin.result.ios.png)
 
 Run the **Windows Phone** project and the following content is shown:
 
-![](http://firstfloorsoftware.com/media/github/xcc/result.wp8.png)
+![](http://firstfloorsoftware.com/media/github/xcc/xamarin.result.wp8.png)
