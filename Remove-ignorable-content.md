@@ -46,7 +46,7 @@ will result in the following output when remove ignorable content is enabled.
 </UserControl>
 ```
 
-When ignorable content is **not** removed, the following XAML will be written by XCC.
+When ignorable content is **not** removed (which is the default XCC behavior), the following XAML will be written by XCC.
 ```xml
 <UserControl
     x:Class="App2.MyUserControl"
