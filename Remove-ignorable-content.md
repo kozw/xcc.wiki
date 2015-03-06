@@ -14,8 +14,8 @@ Just right-click your project, select **Unload Project** followed by **Edit Proj
 ### What content is removed
 The following elements and attributes are removed when remove ignorable content is enabled.
 * The ```xmlns:mc``` declaration
-* All xmlns declarations referenced by ```mc:Ignorable```
 * Both ```mc:Ignorable``` and ```mc:ProcessContent``` attributes defined on the root element
+* All xmlns declarations referenced by ```mc:Ignorable```
 * All elements and attributes in a namespace referenced by ```mc:Ignorable```
 
 Example; the following XAML input
