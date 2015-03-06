@@ -9,7 +9,7 @@ In order to remove all ignorable content you only need to add the following prop
 <XccRemoveIgnorableContent>True</XccRemoveIgnorableContent>
 ```
 
-Just right-click your project, select **Unload Project** followed by **Edit Project** and add the property. **Reload Project** when you're done. Remove the ```XccRemoveIgnorableContent``` property, or sets its value to False to disable this behavior.
+Just right-click your project, select **Unload Project** followed by **Edit Project** and add the property. **Reload Project** when you're done. Remove the ```XccRemoveIgnorableContent``` property, or sets its value to False, to disable this behavior.
 
 ### What content is removed
 The following elements and attributes are removed when remove ignorable content is enabled.
