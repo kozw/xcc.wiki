@@ -1,6 +1,6 @@
 You can instruct XCC to explicitly remove all ignorable content from XAML. Ignorable content in XAML are elements and attributes in namespaces referenced in the ```mc:Ignorable``` attribute (where mc is the prefix for xml namespace ```http://schemas.openxmlformats.org/markup-compatibility/2006```).
 
-Useful in cases where the actual XAML compiler is unable to handle elements and attributes defined in the markup-compatibility namespace. Some versions of the Xamarin XAML compiler seems to suffer from this issue.
+Removing ignorable content is useful in cases where the actual XAML compiler is unable to handle elements and attributes defined in the markup-compatibility namespace. Some versions of the Xamarin XAML compiler seems to suffer from this issue.
 
 ### How to remove ignorable content
 In order to remove all ignorable content you only need to add the following property to your .csproj:
