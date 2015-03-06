@@ -12,8 +12,9 @@ In order to remove all ignorable content you only need to add the following prop
 Just right-click your project, select **Unload Project** followed by **Edit Project** and add the property. **Reload Project** when you're done. Remove the ```XccRemoveIgnorableContent``` property, or sets its value to False to disable this behavior.
 
 ### What content is removed
-The following elements and attributes are removed when remove all ignorable content is enabled.
+The following elements and attributes are removed when remove ignorable content is enabled.
 * The ```xmlns:mc``` declaration
+* All xmlns declarations referenced by ```mc:Ignorable```
 * Both ```mc:Ignorable``` and ```mc:ProcessContent``` attributes defined on the root element
 * All elements and attributes in a namespace referenced by ```mc:Ignorable```
 
